@@ -6,7 +6,7 @@ This project is part of my self-learning journey in web development using HTML, 
 
 ---
 
-Purpose
+### Purpose
 
 The goal of this project is to:
 - Organize STEM subjects in a clear and simple way
@@ -15,20 +15,20 @@ The goal of this project is to:
 - Create a student-friendly learning resource
 
 ---
- Subjects Included
+ ### Subjects Included
 
- Math
+ *Math*
 - Pre-Algebra
 - Algebra 1
 - Algebra 2
 - Geometry
 - Pre-Calculus / AP Pre-Calculus
 
-Physics
+*Physics*
 - Physics 1
 - Physics 2
 
- Programming
+ *Programming*
 - Python Basics
 - Scratch
 
